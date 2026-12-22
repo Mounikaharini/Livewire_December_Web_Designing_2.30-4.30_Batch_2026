@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            margin-top: 50px;
+            width: 100px;
+            height: 150px;
+            background-color: #1b2b02;
+            border-radius: 50%;
+            animation-name: a;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            position: relative;
+            /* transform: translate3d(40px, 20px, 80px);
+            transform: translateZ(80px);      */
+        }
+
+        @keyframes a{
+            0%{
+                left: 0;
+            }
+            50%{
+                left: 100px;
+                transform: rotateZ(15deg);
+            }
+            100%{
+                left: 200px;
+            }
+        }
+        .p1{
+            /* transform: translate(50px, 20px);  */
+            /* transform: translateX(50px);  */
+            /* transform: translateY(50px);  */
+            /* transform: rotate(-0.25turn); */
+            /* transform: rotate(45deg); */
+            /* transform: perspective(600px); */
+
+            background-color: red;
+        }
+        .p1:hover{
+            /* transform: scale(1.2, 1.2); */
+            /* transform: scale(1.2); */
+            /* transform: scaleX(1.2); */
+            /* transform: scaleY(1.2); */
+            /* transform: scaleZ(1.2); */
+
+            /* transform: rotate(45deg); */
+            /* transform: rotate(-0.25turn); */
+
+            /* transform: skew(15deg, 10deg);  */
+/* transform: translate3d(40px, 20px, 80px); */
+  transform: translateZ(80px);     
+            transform: perspective(600px);
+        }
+    </style>
+</head>
+<body>
+    <div id="box" class="p1"></div>
+</body>
+</html>
+
+<!-- .transforms-2d {
+  /* Move (Translate) */
+  transform: translate(50px, 20px);   /* X and Y together */
+  transform: translateX(50px);        /* Horizontal only */
+  transform: translateY(20px);        /* Vertical only */
+
+  /* Resize (Scale) — 1 is normal size, negative flips the element */
+  transform: scale(1.2, 0.8);         /* X and Y separately */
+  transform: scale(1.2);              /* Both X and Y equally */
+  transform: scaleX(1.5);             /* Width only */
+  transform: scaleY(0.5);             /* Height only */
+
+  /* Spin (Rotate) — supports deg, rad, grad, turn */
+  transform: rotate(45deg);           /* Clockwise */
+  transform: rotate(-0.25turn);       /* Counterclockwise quarter turn */
+
+  /* Slant (Skew) */
+  transform: skew(15deg, 10deg);      /* X and Y together */
+  transform: skewX(15deg);            /* Horizontal slant */
+  transform: skewY(10deg);            /* Vertical slant */
+
+  /* 2D Matrix — matrix(scaleX, skewY, skewX, scaleY, translateX, translateY) */
+  transform: matrix(1, 0.2, -0.2, 1, 40, 20);
+} -->
